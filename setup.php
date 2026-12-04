@@ -32,7 +32,7 @@ use GlpiPlugin\Gantt\ProjectTab;
 
 use function Safe\define;
 
-define('PLUGIN_GANTT_VERSION', '1.4.0');
+define('PLUGIN_GANTT_VERSION', '1.4.1');
 
 // Minimal GLPI version, inclusive
 define('PLUGIN_GANTT_MIN_GLPI_VERSION', '12.0.0');
